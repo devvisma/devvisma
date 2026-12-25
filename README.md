@@ -11,8 +11,8 @@ I build data projects in public: 2 project sessions + 1 open-source contribution
 - **Databases:** MySQL, PostgreSQL
 
 ## 🚀 Currently building — 10 data projects
-1. **Retail Data Lakehouse + BI** — Bronze/Silver/Gold pipeline, data-quality checks, KPI dashboard *(MVP running)*
-2. Customer 360 Data Integration Platform *(planned)*
+1. **[Retail Data Lakehouse + BI](https://github.com/devvisma/retail-data-lakehouse)** — Bronze/Silver/Gold pipeline, data-quality checks, KPI dashboard *(MVP running)*
+2. [Customer 360 Data Integration Platform](https://github.com/devvisma/customer-360-platform) *(planned)*
 3. Real-Time Transaction Anomaly Monitor *(planned)*
 4. Data Observability & Pipeline Reliability Platform *(planned)*
 5. Supply Chain Analytics *(planned)*
