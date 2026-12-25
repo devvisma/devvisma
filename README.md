@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hi, I'm visma rai 👋
 
-<!--
-**devvisma/devvisma** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Aspiring Data Analyst** · 7th-semester B.E. Information Science Engineering student at City Engineering College, Bengaluru (graduating 2027)
 
-Here are some ideas to get you started:
+I build data projects in public: 2 project sessions + 1 open-source contribution every day, plus a daily LeetCode problem in Python.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Skills
+- **Languages:** Python, SQL, Java
+- **Data:** Pandas, NumPy, data cleaning, exploratory data analysis, statistics
+- **BI & Visualisation:** Power BI, Tableau, Microsoft Excel
+- **Databases:** MySQL, PostgreSQL
+
+## 🚀 Currently building — 10 data projects
+1. **Retail Data Lakehouse + BI** — Bronze/Silver/Gold pipeline, data-quality checks, KPI dashboard *(MVP running)*
+2. Customer 360 Data Integration Platform *(planned)*
+3. Real-Time Transaction Anomaly Monitor *(planned)*
+4. Data Observability & Pipeline Reliability Platform *(planned)*
+5. Supply Chain Analytics *(planned)*
+6. Cloud Cost Intelligence (FinOps) *(planned)*
+7. Healthcare Data Interoperability — synthetic data *(planned)*
+8. Self-Service BI & Semantic Layer *(planned)*
+9. Industrial IoT Predictive Maintenance Pipeline *(planned)*
+10. Demand Forecasting & Inventory Optimisation *(planned)*
+
+## 📌 Earlier projects
+- Sales Data Analysis and Visualization Dashboard
+- HR Analytics – Employee Attrition Analysis
+- AI-Based Smart Allocation Engine
+- AI-Powered Workforce Intelligence and Predictive Recruitment Platform
+
+## 🌱 Currently learning
+Data engineering workflows (dbt, Airflow, Docker), streaming data, and machine learning fundamentals.
+
+## 📫 Connect
+- LinkedIn: https://www.linkedin.com/in/visma-rai-83660a458/
+- Location: Bengaluru, Karnataka, India
