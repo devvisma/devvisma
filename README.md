@@ -13,8 +13,8 @@ I build data projects in public: 2 project sessions + 1 open-source contribution
 ## 🚀 Currently building — 10 data projects
 1. **[Retail Data Lakehouse + BI](https://github.com/devvisma/retail-data-lakehouse)** — Bronze/Silver/Gold pipeline, data-quality checks, KPI dashboard *(MVP running)*
 2. **[Customer 360 Data Integration Platform](https://github.com/devvisma/customer-360-platform)** *(MVP running)*
-3. Real-Time Transaction Anomaly Monitor *(planned)*
-4. Data Observability & Pipeline Reliability Platform *(planned)*
+3. **[Real-Time Transaction Anomaly Monitor](https://github.com/devvisma/transaction-anomaly-monitor)** — velocity/outlier scoring, alerts dashboard *(MVP running)*
+4. **[Data Observability & Pipeline Reliability Platform](https://github.com/devvisma/data-observability-platform)** — freshness, null, schema-drift and row-count checks, incident dashboard *(MVP running)*
 5. Supply Chain Analytics *(planned)*
 6. Cloud Cost Intelligence (FinOps) *(planned)*
 7. Healthcare Data Interoperability — synthetic data *(planned)*
@@ -34,3 +34,25 @@ Data engineering workflows (dbt, Airflow, Docker), streaming data, and machine l
 ## 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/visma-rai-83660a458/
 - Location: Bengaluru, Karnataka, India
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
