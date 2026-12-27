@@ -1,8 +1,8 @@
 # Hi, I'm visma rai 👋
 
-**Aspiring Data Analyst** · 7th-semester B.E. Information Science Engineering student at City Engineering College, Bengaluru (graduating 2027)
+**Aspiring Data Analyst** · 7th-semester B.E. Information Science Engineering student at City Engineering College, Bengaluru.
 
-I build data projects in public: 2 project sessions + 1 open-source contribution every day, plus a daily LeetCode problem in Python.
+I build data projects in public: 2 project sessions + 1 open-source contribution every day, plus a daily LinkedIn post.
 
 ## 🛠️ Skills
 - **Languages:** Python, SQL, Java
@@ -15,8 +15,8 @@ I build data projects in public: 2 project sessions + 1 open-source contribution
 2. **[Customer 360 Data Integration Platform](https://github.com/devvisma/customer-360-platform)** *(MVP running)*
 3. **[Real-Time Transaction Anomaly Monitor](https://github.com/devvisma/transaction-anomaly-monitor)** — velocity/outlier scoring, alerts dashboard *(MVP running)*
 4. **[Data Observability & Pipeline Reliability Platform](https://github.com/devvisma/data-observability-platform)** — freshness, null, schema-drift and row-count checks, incident dashboard *(MVP running)*
-5. Supply Chain Analytics *(planned)*
-6. Cloud Cost Intelligence (FinOps) *(planned)*
+5. **[Supply Chain Analytics](https://github.com/devvisma/supply-chain-intelligence)** *(MVP running)*
+6. **[Cloud Cost Intelligence (FinOps)](https://github.com/devvisma/cloud-cost-finops)** *(MVP running)*
 7. Healthcare Data Interoperability — synthetic data *(planned)*
 8. Self-Service BI & Semantic Layer *(planned)*
 9. Industrial IoT Predictive Maintenance Pipeline *(planned)*
@@ -34,25 +34,3 @@ Data engineering workflows (dbt, Airflow, Docker), streaming data, and machine l
 ## 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/visma-rai-83660a458/
 - Location: Bengaluru, Karnataka, India
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
