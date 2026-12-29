@@ -19,8 +19,10 @@ I build data projects in public: 2 project sessions + 1 open-source contribution
 6. **[Cloud Cost Intelligence (FinOps)](https://github.com/devvisma/cloud-cost-finops)** *(MVP running)*
 7. **[Healthcare Data Interoperability](https://github.com/devvisma/healthcare-data-platform)** — multi-provider record linkage, de-identification, quality checks, synthetic data *(MVP running)*
 8. **[Self-Service BI & Semantic Layer](https://github.com/devvisma/self-service-bi-semantic-layer)** — governed metrics, row-level security, reconciliation *(MVP running)*
-9. Industrial IoT Predictive Maintenance Pipeline *(planned)*
-10. Demand Forecasting & Inventory Optimisation *(planned)*
+9. **[Industrial IoT Predictive Maintenance Pipeline](https://github.com/devvisma/iot-predictive-maintenance)** *(MVP running)*
+10. **[Demand Forecasting & Inventory Optimisation](https://github.com/devvisma/demand-forecasting-inventory)** *(MVP running)*
+
+**10/10 projects complete.**
 
 ## 📌 Earlier projects
 - Sales Data Analysis and Visualization Dashboard
@@ -34,25 +36,3 @@ Data engineering workflows (dbt, Airflow, Docker), streaming data, and machine l
 ## 📫 Connect
 - LinkedIn: https://www.linkedin.com/in/visma-rai-83660a458/
 - Location: Bengaluru, Karnataka, India
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
