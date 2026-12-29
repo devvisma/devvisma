@@ -2,7 +2,7 @@
 
 **Open to Data Analyst internships (Bengaluru / Remote).** 7th-semester B.E. Information Science Engineering student at City Engineering College, Bengaluru. I build end-to-end data projects — pipelines, quality checks, dashboards and tests — and contribute to open source.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/visma-rai-aa3b07293) [![GitHub](https://img.shields.io/badge/GitHub-devvisma-black?logo=github)](https://github.com/devvisma)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin)](https://www.linkedin.com/in/visma-rai-83660a458) [![GitHub](https://img.shields.io/badge/GitHub-devvisma-black?logo=github)](https://github.com/devvisma)
 
 ## Skills
 
@@ -41,4 +41,4 @@ Honest status: all five are **open and awaiting maintainer review** — none is 
 
 Project data is **synthetic** (generated, seed 42) unless a repository states otherwise — metrics above describe results on that synthetic data, not real business outcomes. Projects were scaffolded with AI assistance and built/explained incrementally by me; each repository documents its design decisions and how to run it.
 
-**Open to internships** — connect on [LinkedIn](https://www.linkedin.com/in/visma-rai-aa3b07293).
+**Open to internships** — connect on [LinkedIn](https://www.linkedin.com/in/visma-rai-83660a458).
